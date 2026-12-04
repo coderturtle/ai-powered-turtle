@@ -1,0 +1,6 @@
+id,name,scope,feasibility_gate,gate_reason,source_id,owner,status
+O1,Close,,unknown,,,,proposed
+O2,Partner,,unknown,,,,proposed
+O3,Acquire,,unknown,,,,proposed
+O4,Replatform,,unknown,,,,proposed
+O5,Stay,,unknown,,,,proposed

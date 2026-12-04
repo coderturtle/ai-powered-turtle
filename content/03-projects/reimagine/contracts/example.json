@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1",
+  "classification": "synthetic",
+  "entities": [
+    {
+      "id": "CAP-01",
+      "kind": "capability",
+      "label": "Transfer management"
+    },
+    {
+      "id": "PROD-01",
+      "kind": "product",
+      "label": "Illustrative ISA"
+    },
+    {
+      "id": "PROC-01",
+      "kind": "process",
+      "label": "ISA transfer"
+    }
+  ],
+  "assertions": [
+    {
+      "id": "A-01",
+      "subject": "PROD-01",
+      "predicate": "requires",
+      "object": "CAP-01",
+      "epistemic_status": "assumed",
+      "review_status": "draft",
+      "scope": {
+        "jurisdiction": "UK",
+        "legal_entity": "fictional"
+      },
+      "effective_from": "2027-12-31",
+      "recorded_on": "2026-12-03",
+      "evidence_ids": [],
+      "rationale": "Synthetic research fixture"
+    },
+    {
+      "id": "A-02",
+      "subject": "CAP-01",
+      "predicate": "realized_by",
+      "object": "PROC-01",
+      "epistemic_status": "assumed",
+      "review_status": "draft",
+      "scope": {
+        "jurisdiction": "UK",
+        "legal_entity": "fictional"
+      },
+      "effective_from": "2027-12-31",
+      "recorded_on": "2026-12-03",
+      "evidence_ids": [],
+      "rationale": "Synthetic research fixture"
+    }
+  ]
+}

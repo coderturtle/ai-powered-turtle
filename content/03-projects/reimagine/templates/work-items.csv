@@ -1,0 +1,6 @@
+id,classification,description,owner,status,primary_gate,dependencies,exit_evidence,approved_budget,stop_condition
+P-01,PRIMARY,Confirm incumbent contractual deadlines,,proposed,G0,,,,
+P-02,PRIMARY,Build illustrative executive thin slice,,proposed,G1,,,,
+R-01,RND,Matched UX experiment,,not_authorised,,,,,Primary gate threatened
+R-02,RND,Semantic depth experiment,,not_authorised,,,,,Minimal model sufficient
+R-03,RND,Platform options appraisal,,not_authorised,,,,,No persistent need
