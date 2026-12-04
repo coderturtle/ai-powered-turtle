@@ -1,0 +1,1 @@
+Historical illustrative prototype only. Not browser-verified, not authoritative, and not a substitute for the five-option financial model. Current provider spelling and scope are governed by research/08-zilo.md and the primary mandate.

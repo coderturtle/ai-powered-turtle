@@ -1,0 +1,108 @@
+{
+  "classification": "SYNTHETIC ONLY",
+  "discount_rate": 0.1,
+  "years": [
+    2027,
+    2028,
+    2029,
+    2030,
+    2031
+  ],
+  "options": [
+    {
+      "id": "O1",
+      "name": "Close",
+      "opening_clients": 0,
+      "initial_loss": 0,
+      "gross_growth": 0,
+      "churn": 0,
+      "revenue_per_client": 0,
+      "variable_per_client": 4,
+      "fixed_cost_m": 0,
+      "change_cash_m": [
+        20,
+        6,
+        2,
+        1,
+        1
+      ],
+      "gate": "unknown"
+    },
+    {
+      "id": "O2",
+      "name": "Partner",
+      "opening_clients": 200000,
+      "initial_loss": 0.12,
+      "gross_growth": 0.02,
+      "churn": 0.01,
+      "revenue_per_client": 32,
+      "variable_per_client": 8,
+      "fixed_cost_m": 3,
+      "change_cash_m": [
+        10,
+        1,
+        0,
+        0,
+        0
+      ],
+      "gate": "unknown"
+    },
+    {
+      "id": "O3",
+      "name": "Acquire",
+      "opening_clients": 250000,
+      "initial_loss": 0.05,
+      "gross_growth": 0.1,
+      "churn": 0.03,
+      "revenue_per_client": 145,
+      "variable_per_client": 35,
+      "fixed_cost_m": 14,
+      "change_cash_m": [
+        65,
+        8,
+        2,
+        0,
+        0
+      ],
+      "gate": "unknown"
+    },
+    {
+      "id": "O4",
+      "name": "Replatform",
+      "opening_clients": 200000,
+      "initial_loss": 0.05,
+      "gross_growth": 0.1,
+      "churn": 0.02,
+      "revenue_per_client": 140,
+      "variable_per_client": 35,
+      "fixed_cost_m": 12,
+      "change_cash_m": [
+        27,
+        4,
+        0,
+        0,
+        0
+      ],
+      "gate": "unknown"
+    },
+    {
+      "id": "O5",
+      "name": "Stay",
+      "opening_clients": 200000,
+      "initial_loss": 0,
+      "gross_growth": 0.1,
+      "churn": 0.02,
+      "revenue_per_client": 140,
+      "variable_per_client": 65,
+      "fixed_cost_m": 18,
+      "change_cash_m": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gate": "unknown"
+    }
+  ]
+}
